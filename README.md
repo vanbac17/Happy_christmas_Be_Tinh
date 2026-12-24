@@ -514,19 +514,19 @@
             <img src="em1.jpg" alt="Kỷ niệm của em" />
             <p>Nụ cười anh thương</p>
           </figure>
-          <figure class="gallery-card optional">
+          <figure class="gallery-card">
             <img src="anh2.jpg" alt="Kỷ niệm 3" />
             <p>Our little moment</p>
           </figure>
-          <figure class="gallery-card optional">
+          <figure class="gallery-card">
             <img src="em2.jpg" alt="Kỷ niệm 4" />
             <p>Sweet memories</p>
           </figure>
-          <figure class="gallery-card optional">
+          <figure class="gallery-card">
             <img src="anh3.jpg" alt="Kỷ niệm 5" />
             <p>Christmas together</p>
           </figure>
-          <figure class="gallery-card optional">
+          <figure class="gallery-card">
             <img src="em3.jpg" alt="Kỷ niệm 6" />
             <p>Forever us</p>
           </figure>
