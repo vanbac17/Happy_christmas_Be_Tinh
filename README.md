@@ -507,11 +507,11 @@
 
         <div class="gallery-grid">
           <figure class="gallery-card">
-            <img src="anh.jpg" alt="Kỷ niệm của anh" />
+            <img src="anh1.jpg" alt="Kỷ niệm của anh" />
             <p>Một nửa yêu thương</p>
           </figure>
           <figure class="gallery-card">
-            <img src="em.jpg" alt="Kỷ niệm của em" />
+            <img src="em1.jpg" alt="Kỷ niệm của em" />
             <p>Nụ cười anh thương</p>
           </figure>
           <figure class="gallery-card optional">
