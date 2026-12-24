@@ -452,9 +452,9 @@
         </div>
 
         <div class="letter-copy">
-          <p>Giữa hàng triệu người trên thế giới, thật may mắn vì chúng mình đã tìm thấy nhau. ❤️</p>
-          <p>Chúc em một mùa Giáng Sinh thật ấm áp, bình an và ngập tràn niềm vui. Mong những điều dịu dàng nhất sẽ đến với em, hôm nay và cả những ngày sau nữa.</p>
-          <p>Dù đôi lúc chúng mình không thể ở cạnh nhau, anh vẫn luôn mong hai trái tim luôn hướng về nhau, cùng nhau đi qua mọi khoảng cách và chờ đón những mùa Noel thật hạnh phúc.</p>
+          <p>Giữa hàng tỷ người trên thế giới, thật may mắn vì chúng mình đã tìm thấy nhau, Mong rằng chúng ta sẽ mãi mãi cầm tay nhau đi đến cuối đoạn đường đời ❤️</p>
+          <p>CHúc em một mùa giáng sinh thật ấm áp, bình an và ngập tràn niềm vui. Mong rằng những điều dịu dàng nhất sẽ đến với em, hôm nay và những ngày sau nữa.</p>
+          <p>Dù đôi lúc chúng mình không thể ở cạnh nhau, anh vẫn luôn mong hai trái tim luôn hướng về nhau, cùng nhau đi qua mọi khoảng cách và chờ đón những mùa Noel thật hạnh phúc. Trong khoảng thời gian vừa rồi dù có thật sự nhiều sự khó khăn sự dỗi hờn thật sự là khoảng thời gian khó khăn em ha nhưng anh nghĩ rằng dù có khó khăn đến mấy dù có ở cách xa nhưng hai trái tim vẫn hướng về nhau vẫn cùng chung một nhịp đập. Anh yêu bé Tình của anh rất rất nhiều ❤️❤️❤️ </p>
           <p class="signature">Merry Christmas, my love! 🎄</p>
         </div>
       </div>
