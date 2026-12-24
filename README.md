@@ -1,21 +1,5 @@
-.letter-heading {
-    margin: 15px 0 20px;
-    text-align: center;
-    color: #8c233f;
-}
-
-.letter-heading .small-title {
-    font: 700 10px Arial, sans-serif;
-    letter-spacing: .3em;
-    text-transform: uppercase;
-    color: #b17a50;
-}
-
-.letter-heading h2 {
-    margin: 7px 0 0;
-    font-size: clamp(27px, 5vw, 39px);
-    font-weight: 500;
-}
+<html lang="vi">
+<head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#650c25" />
