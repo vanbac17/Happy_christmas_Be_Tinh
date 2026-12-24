@@ -262,7 +262,15 @@
     .polaroid:nth-child(2) { transform: rotate(3deg); margin-top: 20px; }
     .polaroid img { display: block; width: 100%; height: 190px; object-fit: cover; background: #f1d6d7; }
     .polaroid figcaption { padding-top: 9px; text-align: center; font: italic 14px Georgia, serif; color: #875063; }
-    .letter-copy { font: 16px/1.85 Georgia, "Times New Roman", serif; color: #704050; }
+    .letter-copy {
+    font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.9;
+    color: #704050;
+    letter-spacing: 0;
+    word-spacing: normal;
+}
     .letter-copy p { margin: 0 0 13px; }
     .letter-copy .signature { margin-top: 18px; color: #a52d50; font-size: 22px; font-style: italic; }
     .letter-actions { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; margin-top: 24px; }
