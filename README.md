@@ -524,7 +524,7 @@
           </figure>
           <figure class="gallery-card">
             <img src="anh3.jpg" alt="Kỷ niệm 5" />
-            <p>Christmas together</p>
+            <p>Carrying love on shoulders</p>
           </figure>
           <figure class="gallery-card">
             <img src="em3.jpg" alt="Kỷ niệm 6" />
